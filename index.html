@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>画像ダウンロードページ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+    }
+
+    .image-container {
+      margin-bottom: 50px;
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .download-btn:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>画像ダウンロードページ</h1>
+
+  <div class="image-container">
+    <h2>月夜のるーと</h2>
+    <img src="moon.png" alt="月夜のるーと">
+    <br>
+    <a href="moon.png" download class="download-btn">
+      ダウンロード
+    </a>
+  </div>
+
+  <div class="image-container">
+    <h2>帽子パターン</h2>
+    <img src="hat_pattern.png" alt="帽子パターン">
+    <br>
+    <a href="hat_pattern.png" download class="download-btn">
+      ダウンロード
+    </a>
+  </div>
+
+</body>
+</html>
